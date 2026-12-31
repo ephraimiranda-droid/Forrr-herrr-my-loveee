@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d19">
+<title>A little piece of my heart — for Fini ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&display=swap');
+:root{--ink:#f8eaf0;--muted:#c9aebd;--rose:#e9a9bd;--wine:#6e304d;--bg:#160d19;--gold:#e7cba4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#462238 0%,#241323 42%,#100b14 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(1px 1px at 10% 15%,#fff 99%,transparent),radial-gradient(1px 1px at 70% 25%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 35% 68%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 78%,#fff 99%,transparent),radial-gradient(1px 1px at 55% 45%,#fff 99%,transparent);background-size:230px 210px}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.5;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:1;transform:scale(1.8)}}
+main{position:relative;z-index:1;width:min(100% - 32px,720px);margin:auto;padding:52px 0 42px;text-align:center}
+.eyebrow{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1,h2,.script{font-family:'Cormorant Garamond',serif;font-weight:400}
+h1{font-size:clamp(3rem,12vw,6.2rem);line-height:.9;margin:22px 0 16px}
+h1 em{color:var(--rose);font-weight:400}
+.subtitle{color:var(--muted);font-size:.92rem;line-height:1.8;max-width:440px;margin:0 auto}
+.moon{font-size:2.1rem;margin:26px 0 8px;filter:drop-shadow(0 0 16px #f4bfd4)}
+button{font:inherit;cursor:pointer;border:1px solid #d99db6;color:#fff1f5;background:linear-gradient(135deg,#783b59,#4b263f);border-radius:999px;padding:13px 23px;letter-spacing:.04em;box-shadow:0 8px 30px #09060b66;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.13)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.primary{margin-top:28px}
+.small-note{font-size:.72rem;color:#b99baa;margin-top:13px}
+.hidden{display:none!important}
+.panel{margin:38px auto 0;padding:clamp(23px,6vw,42px);border:1px solid #e6b6ca55;border-radius:5px 5px 5px 5px;background:linear-gradient(145deg,#fff8f00d,#d78aa00c);box-shadow:0 20px 70px #08050c66;position:relative;overflow:hidden}
+.panel:before{content:"✧";position:absolute;top:12px;left:17px;color:#e7cba477;font-size:1.3rem}
+.panel:after{content:"✧";position:absolute;bottom:12px;right:17px;color:#e7cba477;font-size:1.3rem}
+h2{font-size:clamp(2rem,7vw,3.3rem);color:#f1c5d4;margin:8px 0 18px}
+.letter{font-family:'Cormorant Garamond',serif;font-size:clamp(1.22rem,4.5vw,1.55rem);line-height:1.65;color:#f6e8ed;text-align:left;white-space:pre-line}
+.signature{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;color:var(--rose);text-align:right;margin-top:24px}
+.divider{color:var(--gold);letter-spacing:.6em;margin:28px 0}
+.verse{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;line-height:1.55;color:#f2d8e1}
+.reference{font-size:.75rem;letter-spacing:.12em;color:var(--gold);margin-top:10px}
+.reasons{display:grid;gap:12px;margin-top:20px;text-align:left}
+.reason{border:1px solid #e6b6ca33;border-radius:14px;padding:15px 17px;background:#ffffff08;color:#f3dfe7;line-height:1.55}
+.reason span{color:var(--rose);margin-right:8px}
+.final-line{font-family:'Cormorant Garamond',serif;font-size:clamp(2.1rem,8vw,4rem);line-height:1.12;color:#f5c8d7;margin:20px 0}
+.footer{margin-top:42px;color:#b99baa;font-size:.72rem;letter-spacing:.12em}
+.flower{font-size:2rem;letter-spacing:.25em;margin:12px 0}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<main>
+  <div class="eyebrow">a little midnight surprise · 2027</div>
+  <div class="moon" aria-hidden="true">☾ ✧</div>
+  <section id="welcome">
+    <h1>For <em>Fini</em>,<br>with all my heart.</h1>
+    <p class="subtitle">A tiny place in the universe, made just for you.<br>Before the year begins… there's something I want you to open.</p>
+    <div class="flower" aria-hidden="true">✿ ❀ ✿</div>
+    <button class="primary" id="openBtn">Open your little surprise ♡</button>
+    <p class="small-note">P.S. yes, you have to tap it. I made the rules. hehe.</p>
+  </section>
+
+  <section id="letterSection" class="panel hidden">
+    <div class="eyebrow">a letter for my favourite person</div>
+    <h2>Dear Fini, ♡</h2>
+    <div class="letter" id="letterText">Before this new year begins, I just want you to know how grateful I am that God let our paths cross.
+
+You became one of the sweetest parts of my year, in ways I don't think I could ever explain perfectly. Your little habits, your laugh, the way you make an ordinary moment feel special… even your dramatic side (yes, I'm talking about you 😭).
+
+I pray this year brings you peace on the days that feel heavy, courage when things get difficult, and a thousand little reasons to smile. May God guide your steps, protect your heart, and remind you how deeply loved you are.
+
+I can't promise that every day will be perfect, but I can promise to keep choosing kindness, honesty, patience, and effort. I want to celebrate your happy moments, listen when you need someone, and remind you that you never have to pretend to be okay around me.
+
+Thank you for being you, Fini. And please don't let this make you too proud… you're still a certified little troublemaker. 🤍
+
+Happy New Year, my favourite girl. I love you more than these words can fit.</div>
+    <div class="signature">Always, with love ♡</div>
+    <div class="divider">✧ · ✧ · ✧</div>
+    <p class="verse">“We love because He first loved us.”</p>
+    <div class="reference">1 JOHN 4:19</div>
+    <p class="subtitle" style="margin-top:18px">My prayer for you: may this year be gentle with your heart, and may you always feel God's love surrounding you.</p>
+    <button class="primary" id="nextBtn">There's one more thing…</button>
+  </section>
+
+  <section id="finalSection" class="panel hidden">
+    <div class="eyebrow">one last thing before midnight</div>
+    <div class="flower">🌷 ✨ 🌷</div>
+    <p class="subtitle">Out of all the moments this year could have given me…</p>
+    <div class="final-line">If I could relive this year,<br><em>I'd still find you.</em></div>
+    <p class="letter" style="text-align:center;font-size:1.35rem">Here's to another year of little memories, silly conversations, growing together, and choosing what is good. I love you the most, Fini. ♡</p>
+    <div class="divider">✧ · ✧ · ✧</div>
+    <p class="verse">May God write beautiful chapters for you this year.</p>
+    <div class="reference">HAPPY NEW YEAR, FINI ♡</div>
+    <button class="primary" id="replayBtn">Read it all again ↺</button>
+  </section>
+  <div class="footer">MADE WITH A VERY FULL HEART · JUST FOR YOU, FINI</div>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.opacity=(.2+Math.random()*.6);stars.appendChild(s)}
+const welcome=document.getElementById('welcome'),letter=document.getElementById('letterSection'),final=document.getElementById('finalSection');
+function show(el){[welcome,letter,final].forEach(x=>x.classList.add('hidden'));el.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('openBtn').addEventListener('click',()=>{show(letter);burst()});
+document.getElementById('nextBtn').addEventListener('click',()=>{show(final);burst()});
+document.getElementById('replayBtn').addEventListener('click',()=>show(welcome));
+function burst(){
+ const c=document.getElementById('confetti'),ctx=c.getContext('2d');c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.scale(devicePixelRatio,devicePixelRatio);
+ const bits=Array.from({length:90},()=>({x:innerWidth/2,y:innerHeight*.38,vx:(Math.random()-.5)*8,vy:Math.random()*-8-2,life:70+Math.random()*35,size:2+Math.random()*4,rot:Math.random()*6}));
+ let frame=0;function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=.13;b.life--;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.rot);ctx.fillStyle=['#f4bfd4','#e7cba4','#fff0f5','#b87591'][Math.floor(Math.random()*4)];ctx.fillRect(-b.size/2,-b.size/2,b.size,b.size*1.8);ctx.restore()});if(++frame<95)requestAnimationFrame(draw);else ctx.clearRect(0,0,innerWidth,innerHeight)}draw();
+}
+addEventListener('resize',()=>{const c=document.getElementById('confetti');c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio});
+</script>
+</body>
+</html>
